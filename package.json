@@ -1,0 +1,16 @@
+{
+  "name": "watch-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram bot that watches web pages and alerts you, with a free AI assistant.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:env": "node --env-file=.env index.js",
+    "check": "node --check index.js && node --check bot.js && node --check store.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
